@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "firmasett": {
+      "type": "http",
+      "url": "https://firmasett.no/mcp"
+    }
+  }
+}
