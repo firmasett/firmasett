@@ -2,6 +2,9 @@
 
 <!-- mcp-name: no.firmasett/firmasett -->
 
+[![firmasett MCP server](https://glama.ai/mcp/servers/firmasett/firmasett/badges/score.svg)](https://glama.ai/mcp/servers/firmasett/firmasett)
+[![Firmasett MCP connector](https://glama.ai/mcp/connectors/no.firmasett/firmasett/badges/score.svg)](https://glama.ai/mcp/connectors/no.firmasett/firmasett)
+
 Search and enrich Norwegian companies from an AI agent, a script or the terminal: every active private company in Norway with register data,
 latest annual accounts, and the managing director (*daglig leder*, the Norwegian CEO role) with best e-mail, mobile number and LinkedIn profile,
 each with its source and a confidence grade A–E. Rebuilt every night from the Brønnøysund registers, the Register of Company Accounts, NAV and the
