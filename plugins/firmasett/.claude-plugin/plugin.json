@@ -1,0 +1,19 @@
+{
+  "name": "firmasett",
+  "version": "1.3.0",
+  "description": "Norwegian company data for AI agents: search and enrich Norwegian companies, financials, and managing directors' e-mail, mobile and LinkedIn.",
+  "author": {
+    "name": "Moocommerce AS",
+    "url": "https://firmasett.no/en"
+  },
+  "homepage": "https://firmasett.no/en",
+  "repository": "https://github.com/firmasett/firmasett",
+  "license": "MIT",
+  "keywords": [
+    "norway",
+    "company-data",
+    "b2b",
+    "mcp",
+    "enrichment"
+  ]
+}

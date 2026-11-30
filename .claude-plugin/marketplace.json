@@ -1,0 +1,14 @@
+{
+  "name": "firmasett",
+  "description": "Norwegian company data for Claude Code",
+  "owner": {
+    "name": "Moocommerce AS"
+  },
+  "plugins": [
+    {
+      "name": "firmasett",
+      "source": "./plugins/firmasett",
+      "description": "Norwegian company data for AI agents: search and enrich Norwegian companies, financials, and managing directors' e-mail, mobile and LinkedIn."
+    }
+  ]
+}

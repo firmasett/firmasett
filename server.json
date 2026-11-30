@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "no.firmasett/firmasett",
+  "title": "Firmasett – Norwegian company data",
+  "description": "Norwegian company data: search companies, financials and managing directors' contact details.",
+  "version": "1.3.0",
+  "websiteUrl": "https://firmasett.no/en",
+  "repository": {
+    "url": "https://github.com/firmasett/firmasett",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://firmasett.no/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer fs_… API key. Leave empty to sign in with OAuth. Free key: POST /v1/registrer or https://firmasett.no/konsoll",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "firmasett",
+      "version": "1.3.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [],
+      "environmentVariables": [
+        {
+          "name": "FIRMASETT_NOKKEL",
+          "description": "Firmasett API key (fs_…)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
